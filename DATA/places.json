@@ -1,0 +1,224 @@
+[
+  {
+    "name": "ENSAM Meknès",
+    "category": "School",
+    "lat": 33.8583703,
+    "lng": -5.5716649,
+    "note": "Main campus"
+  },
+
+  {
+    "name": "Private Hospital Bab Mansour",
+    "category": "Hospital",
+    "lat": 33.8777739,
+    "lng": -5.5332564,
+    "note": ""
+  },
+  {
+    "name": "Cafe Estrella",
+    "category": "COFEESHOP",
+    "lat": 33.860667201995064, 
+    "lng": -5.5693767796641165,
+    "note": ""
+  },
+  {
+    "name": "Cafe Saraya",
+    "category": "COFEESHOP",
+    "lat": 33.859009846104165,  
+    "lng": -5.562782609963345,
+    "note": ""
+  },
+  {
+    "name": "Cafe Platina",
+    "category": "COFEESHOP",
+    "lat": 33.85845217500574,  
+    "lng": -5.565372152100403,
+    "note": ""
+  },
+  {
+    "name": "Cafe Zenith",
+    "category": "COFEESHOP",
+    "lat": 33.858538206381006,  
+    "lng": -5.568890686903937,
+    "note": ""
+  },
+  {
+    "name": "Bayt Al Maarifa ",
+    "category": "Cité universitaire ",
+    "lat": 33.85841792948233,  
+    "lng": -5.569722171696977,
+    "note": ""
+  },
+  {
+    "name": "Cafe Twin",
+    "category": "COFEESHOP",
+    "lat": 33.85872391135254, 
+    "lng": -5.570776462576241,
+    "note": ""
+  },
+  {
+    "name": "laundry",
+    "category": "laundry",
+    "lat": 33.860667201995064, 
+    "lng": -5.56905,
+    "note": ""
+  },
+  {
+    "name": "Carpenter",
+    "category": "Carpenter",
+    "lat": 33.86082923529868,   
+    "lng":-5.571262572828843,
+    "note": ""
+  },
+  {
+    "name": "Mosque AL IKHLAS",
+    "category": "Mosque",
+    "lat": 33.860667201995064, 
+    "lng": -5.5693767796641165,
+    "note": ""
+  },
+  {
+    "name": "Bus Hamria 26",
+    "category": "BUS STATION",
+    "lat": 33.85875, 
+    "lng": -5.57169,
+    "note": ""
+  },
+  {
+    "name": "Bus Hamria 26 ",
+    "category": "BUS STATION",
+    "lat": 33.85880, 
+    "lng": -5.56713,
+    "note": ""
+  },
+  {
+    "name": "Bus lhdim 20",
+    "category": "BUS STATION",
+    "lat": 33.85893, 
+    "lng": -5.57810,
+    "note": ""
+  },
+  {
+    "name": "drugstore",
+    "category": "drugstore",
+    "lat": 33.86494, 
+    "lng": -5.57662,
+    "note": ""
+  },
+  {
+    "name": "Laundry",
+    "category": "laundry",
+    "lat": 33.85813, 
+    "lng": -5.57620,
+    "note": ""
+  },
+  {
+    "name": "SWIQA",
+    "category": "swiqa",
+    "lat": 33.86374, 
+    "lng": -5.56768,
+    "note": ""
+  },
+  {
+    "name": "JAWHARAT AL 3OULOUM",
+    "category": "LIBRARY",
+    "lat": 33.85873,
+    "lng": -5.56608,
+    "note": ""
+  },
+  {
+    "name": "BELGHIT",
+    "category": "LIBRARY",
+    "lat": 33.85941, 
+    "lng": -5.57108,
+    "note": ""
+  },
+  {
+    "name": "POLICE STATION",
+    "category": "POLICE STATION",
+    "lat": 33.85348, 
+    "lng": -5.56325,
+    "note": ""
+  },
+  {
+    "name": "Clinique Internationale Saiss",
+    "category": "Hospital",
+    "lat": 33.8878557,
+    "lng": -5.5424469,
+    "note": ""
+  },
+  {
+    "name": "Hopital Moulay Ismail",
+    "category": "Hospital",
+    "lat": 33.8926107,
+    "lng": -5.5456506,
+    "note": ""
+  },
+
+  {
+    "name": "Pharmacie Ryad El Ismailia",
+    "category": "Pharmacy",
+    "lat": 33.8565519,
+    "lng": -5.5680704,
+    "note": ""
+  },
+  {
+    "name": "Pharmacie Anassi",
+    "category": "Pharmacy",
+    "lat": 33.8588168,
+    "lng": -5.5641861,
+    "note": ""
+  },
+  {
+    "name": "Pharmacie El Kettani",
+    "category": "Pharmacy",
+    "lat": 33.8639846,
+    "lng": -5.5617208,
+    "note": ""
+  },
+
+  {
+    "name": "O2 Fitness Meknès",
+    "category": "Gym",
+    "lat": 33.8627628,
+    "lng": -5.5605568,
+    "note": ""
+  },
+  {
+    "name": "StayFit Gym",
+    "category": "Gym",
+    "lat": 33.8603649,
+    "lng": -5.5625124,
+    "note": ""
+  },
+  {
+    "name": "EXtra Fitness",
+    "category": "Gym",
+    "lat": 33.8599491,
+    "lng": -5.5708080,
+    "note": ""
+  },
+
+  {
+    "name": "Marjane Meknès",
+    "category": "Supermarket",
+    "lat": 33.8546897,
+    "lng": -5.5809280,
+    "note": ""
+  },
+  {
+    "name": "Marjane Market",
+    "category": "Supermarket",
+    "lat": 33.8603989,
+    "lng": -5.5492661,
+    "note": ""
+  },
+  {
+    "name": "Carrefour Market Stade d'Honneur",
+    "category": "Supermarket",
+    "lat": 33.8923770,
+    "lng": -5.5405440,
+    "note": ""
+  }
+]
+

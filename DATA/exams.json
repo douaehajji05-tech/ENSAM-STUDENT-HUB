@@ -1,0 +1,2226 @@
+[
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ALG",
+    "element": "",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ALG/TD2.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ANALYSE",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ANALYSE/LM315-exam-2006-2007-P2-S1-corr.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ANALYSE",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ANALYSE/LM315-exam-2006-2007-P2-S1.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ANALYSE",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ANALYSE/LM315-exam-2006-2007-P2-S2-corr.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ANALYSE",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ANALYSE/LM315-exam-2006-2007-P2-S2.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ANALYSE",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ANALYSE/LM315-exam-2007-2008-P2-S1-corr.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ANALYSE",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ANALYSE/LM315-exam-2007-2008-P2-S1.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ANALYSE",
+    "element": "",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ANALYSE/LM315-partiel-2007-2008-P2-corr.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ANALYSE",
+    "element": "",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ANALYSE/LM315-partiel-2007-2008-P2.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "CONST MECA",
+    "element": "CONT MECA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/CONST MECA/CONT MECA/Exam_2019-2020.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "CONST MECA",
+    "element": "CONT MECA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/CONST MECA/CONT MECA/exam_2022-2023 (5).pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "CONST MECA",
+    "element": "CONT MECA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/CONST MECA/CONT MECA/Sim exam1_2019-2020.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "CONST MECA",
+    "element": "CONT MECA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/CONST MECA/CONT MECA/Sim exam1_correct_2019-2020.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "CONST MECA",
+    "element": "CONT MECA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/CONST MECA/CONT MECA/Sim exam2_2019-2020.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ELECTRO",
+    "element": "CINETIQUE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ELECTRO/CINETIQUE/Exam_2021-2022 (2).pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ELECTRO",
+    "element": "CINETIQUE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ELECTRO/CINETIQUE/Manuel exams corrigés.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ELECTRO",
+    "element": "STATIQUE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ELECTRO/STATIQUE/Exam_2015-2016.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ELECTRO",
+    "element": "STATIQUE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ELECTRO/STATIQUE/Exam_2020-2021.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ELECTRO",
+    "element": "STATIQUE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ELECTRO/STATIQUE/Exam_2021-2022 (3).pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ELECTRO",
+    "element": "STATIQUE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ELECTRO/STATIQUE/Exam_correct_2015-2016.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ELECTRO",
+    "element": "STATIQUE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ELECTRO/STATIQUE/Exam_correct_2016-2017.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ELECTRO",
+    "element": "STATIQUE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ELECTRO/STATIQUE/Exam_correct_2018-2019.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "ELECTRO",
+    "element": "STATIQUE",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/ELECTRO/STATIQUE/Ratt_2020-2021.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "LES LANGUES",
+    "element": "ANG",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/LES LANGUES/ANG/Exam_2022-2023 (3).pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "MECA DU POINT",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/MECA DU POINT/Exam_2021-2022 (1).pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "MECA DU POINT",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/MECA DU POINT/Exam_2021-2022.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "MECA DU POINT",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/MECA DU POINT/Exam_2022-2023 (1).pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "MECA DU POINT",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/MECA DU POINT/Exam_2022-2023.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "MECA DU POINT",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/MECA DU POINT/Exam_correct_2022-2023.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S1",
+    "module": "MECA DU POINT",
+    "element": "",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/1err/s1/MECA DU POINT/Exos Travail_Energie_Puissance.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "ANALYSE 2",
+    "element": "",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/ANALYSE 2/exercices_corriges_calculs_de_primitives.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "ANALYSE 2",
+    "element": "",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/ANALYSE 2/Exm 18-19   solution - Copie.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "ANALYSE 2",
+    "element": "",
+    "type": "Rattrapage",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/ANALYSE 2/Exm rattrapage 18-19   solution - Copie.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "ANALYSE 2",
+    "element": "",
+    "type": "Control",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/ANALYSE 2/Solution_Controle 18-19 - Copie.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "AUTO CONST 2",
+    "element": "AUTO",
+    "type": "TD",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/AUTO CONST 2/AUTO/AUTOMATISME cours+td CORRIGE+ tests+exam+ratts.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "AUTO CONST 2",
+    "element": "CONST 2",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/AUTO CONST 2/CONST 2/cdc_exercices_corriges.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "AUTO CONST 2",
+    "element": "CONST 2",
+    "type": "Control",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/AUTO CONST 2/CONST 2/controles.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "CHIMIE GENE MATERIAUX",
+    "element": "CHIMIE GENERALE",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/CHIMIE GENE MATERIAUX/CHIMIE GENERALE/Corrigé Serie N°1_Chimie Générale.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "CHIMIE GENE MATERIAUX",
+    "element": "CONNAISS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/CHIMIE GENE MATERIAUX/CONNAISS/Exam_2008-2009.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "CHIMIE GENE MATERIAUX",
+    "element": "CONNAISS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/CHIMIE GENE MATERIAUX/CONNAISS/Exam_2021-2022 (4).pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "CHIMIE GENE MATERIAUX",
+    "element": "CONNAISS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/CHIMIE GENE MATERIAUX/CONNAISS/Exam_2022-2023 (4).pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "CHIMIE GENE MATERIAUX",
+    "element": "CONNAISS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/CHIMIE GENE MATERIAUX/CONNAISS/Exam_correct_2008-2009.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "CHIMIE GENE MATERIAUX",
+    "element": "CONNAISS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/CHIMIE GENE MATERIAUX/CONNAISS/Exam_correct_2021-2022.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "CHIMIE GENE MATERIAUX",
+    "element": "CONNAISS",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/CHIMIE GENE MATERIAUX/CONNAISS/Ratt_2021-2022.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "PROCEDES",
+    "element": "FORGE FOND",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/PROCEDES/FORGE FOND/Examens fondrie corrigee (my ensam).pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "PROCEDES",
+    "element": "USI1",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/PROCEDES/USI1/examens usinage.pdf"
+  },
+  {
+    "year": "1err",
+    "semester": "S2",
+    "module": "THERMO STAT FLUIDES",
+    "element": "THERMO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/1err/S2/THERMO STAT FLUIDES/THERMO/Examens corrigés & Problèmes supplémentaires.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "ANALYSE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/ANALYSE/Exam 2021-2022 Correction.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "ANALYSE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/ANALYSE/Exam 2021-2022.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "ANALYSE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/ANALYSE/Exam 2022-2023 Correction.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "ANALYSE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/ANALYSE/Exam 2022-2023.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "ANALYSE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/ANALYSE/Exam 2023-2024 Correction.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "ANALYSE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/ANALYSE/Exam 2023-2024.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "ANALYSE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/ANALYSE/Exam 2024-2025 + correction.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "ANALYSE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/ANALYSE/Exam 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "ANALYSE",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/ANALYSE/Ratt 2021-2022 Correction V2 (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "TOPO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/TOPO/CamScanner 12-26-2023 10.32 (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "TOPO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/TOPO/Exam 2021-2022 (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "TOPO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/TOPO/Exam 2021-2022 Correction (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "TOPO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/TOPO/Exam 2022-2023 (3).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "TOPO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/TOPO/Exam 2022-2023 Correction (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "TOPO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/TOPO/Exam 2023-2024 (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ANALYSE 3",
+    "element": "TOPO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ANALYSE 3/TOPO/Exam 2023-2024 Correction (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "ART ET CULT",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/ART ET CULT/Exam Arts et Culture Normale 25-26.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/Correction NOR 2020.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/Exam 2021-2022 Avec Correction (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/Exam 2021-2022 Avec Correction.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/Exam 2022-2023 (2).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/NOR 2009.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/NOR 2012.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/NOR 2014.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/NOR 2015.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/NOR 2016.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/NOR 2017.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/NOR 2018.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/NOR 2020.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/AUTO/Ratt 2021-2022 Correction V2 (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "RDM",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/RDM/Correction exam 23-24.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "RDM",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/RDM/Exam 2022-2023 (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "RDM",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/RDM/Exam normal 24-25.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "AUTO RDM",
+    "element": "RDM",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/AUTO RDM/RDM/Exam ratt 24-25.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CHIMIE ORGA ET METALLURGIE",
+    "element": "CHIMIE ORGA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CHIMIE ORGA ET METALLURGIE/CHIMIE ORGA/Exam 2021-2022 (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CHIMIE ORGA ET METALLURGIE",
+    "element": "CHIMIE ORGA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CHIMIE ORGA ET METALLURGIE/CHIMIE ORGA/Exam 2023-2024 Correction (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CHIMIE ORGA ET METALLURGIE",
+    "element": "CHIMIE ORGA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CHIMIE ORGA ET METALLURGIE/CHIMIE ORGA/Exam 2023-2024.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CHIMIE ORGA ET METALLURGIE",
+    "element": "CHIMIE ORGA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CHIMIE ORGA ET METALLURGIE/CHIMIE ORGA/Exam Chimie 2024-2025.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CHIMIE ORGA ET METALLURGIE",
+    "element": "CHIMIE ORGA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CHIMIE ORGA ET METALLURGIE/CHIMIE ORGA/Exam Chimie 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CHIMIE ORGA ET METALLURGIE",
+    "element": "METALLURGIE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CHIMIE ORGA ET METALLURGIE/METALLURGIE/Exam Méta 2024-2025.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CHIMIE ORGA ET METALLURGIE",
+    "element": "METALLURGIE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CHIMIE ORGA ET METALLURGIE/METALLURGIE/Exam Méta 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CHIMIE ORGA ET METALLURGIE",
+    "element": "METALLURGIE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CHIMIE ORGA ET METALLURGIE/METALLURGIE/EXAMEN METALURGIE.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/2022-2023/2020-2021/Ex1 ADN.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/2022-2023/2020-2021/Ex2 Matrice.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/2022-2023/2020-2021/Ex3 Vaccination.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/2022-2023/2020-2021/Exam 20-21.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/2022-2023/Exam 2022-2023.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/2023-2024/Exam 2023-2024.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/2023-2024/Exercice 1.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/2023-2024/Exercice 2.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/CamScanner 11-08-2023 16.08.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/Exam 2021-2022 (3).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/Exam 2021-2022 Correction (2).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/Exam 2024-2025.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/Exam 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/Ratt 2020-2021.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "CPP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/CPP/Ratt 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "PROBA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/PROBA/Exam 2021-2022.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "PROBA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/PROBA/Exam 2022-2023.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "PROBA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/PROBA/Exam 2023-2024.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "PROBA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/PROBA/Exam Proba 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "PROBA",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/PROBA/Ratt 2021-2022.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "CPP PROBA",
+    "element": "PROBA",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/CPP PROBA/PROBA/Ratt Proba 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "LES LANGUES",
+    "element": "ANG",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/LES LANGUES/ANG/2nd year Resit-EXAM.....,.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "LES LANGUES",
+    "element": "ANG",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/LES LANGUES/ANG/Exam 2023-2024 (3).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "LES LANGUES",
+    "element": "ANG",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/LES LANGUES/ANG/Exam Eng 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "LES LANGUES",
+    "element": "FR",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/LES LANGUES/FR/Exam 1.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "LES LANGUES",
+    "element": "FR",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/LES LANGUES/FR/Exam 2.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "LES LANGUES",
+    "element": "FR",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/LES LANGUES/FR/Exam 2023-2024 (2).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "LES LANGUES",
+    "element": "FR",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/LES LANGUES/FR/Exam Fr 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "LES LANGUES",
+    "element": "FR",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/LES LANGUES/FR/Ratt Fr 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "LES LANGUES",
+    "element": "FR",
+    "type": "Test",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/LES LANGUES/FR/Test S3.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2015-2016/Page 1 _ Pb2.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2015-2016/Page 2 _ Pb2.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2015-2016/Page 3 _ Pb2.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2015-2016/Page 4 _ Pb2.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2015-2016/Page 5 _ Pb2.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2015-2016/Page 6 _ Pb2.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2016-2017/Page 1 _ Pb3.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2016-2017/Page 2 _ Pb3.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2016-2017/Page 3 _ Pb3.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2016-2017/Page 4 _ Pb3.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2016-2017/Page 5 _ Pb3.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2016-2017/Page 6 _ Pb3.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2016-2017/Page 7 _ Pb3.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2016-2017/Page 8 _ Pb3.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2016-2017/Page 9 _ Pb3.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2017-2018/Page 1 _ Pb5 (1).jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2017-2018/Page 2 _ Pb5 (1).jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2017-2018/Page 3 _ Pb5 (1).jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/2017-2018/Page 5 _ Pb5 (1).jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Exam  2021-2022 Correction.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Exam 2019-2020.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Exam 2023-2024 (5).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Exam 2023-2024 Correction (2).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Exam mécanique des solides 24-25.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Ratt 2018-2019/Page 1 _ Pb6.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Ratt 2018-2019/Page 2 _ Pb6.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Ratt 2018-2019/Page 3 _ Pb6.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Ratt 2019-2020 (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Exam MSI 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Exam MSI Correction Prof 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "MSI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/MSI/Ratt MSI 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "USI",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/USI/Exam Usinage 2025-2026.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "USI",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/USI/examen usi 2.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S3",
+    "module": "MSI USI",
+    "element": "USI",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S3/MSI USI/USI/Ratt 2024-2025.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "ALG 2",
+    "element": "",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/ALG 2/Corrigé_Reduction 1.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "ALG 2",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/ALG 2/Exam 2022-2023 (4).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "ALG 2",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/ALG 2/Exam 2022-2023 Avec Correction.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "ALG 2",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/ALG 2/Exam 2023-2024 (2) (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "ALG 2",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/ALG 2/Exam 2024.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "EDM",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/EDM/Exam 2023-2024 Correction (2).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "EDM",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/EDM/Examen EDM 2024-2025 BARABAS .pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "EDM",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/EDM/examen-si-2-bac-stm-2016-session-normale-sujet.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "EDM",
+    "element": "",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/EDM/Guidage En Rotation - BARABAS.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "PA CMN",
+    "element": "CMN",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/PA CMN/CMN/CorrigeExam_24_25.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "PA CMN",
+    "element": "CMN",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/PA CMN/CMN/Exam 2020-2021 Correction.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "PA CMN",
+    "element": "CMN",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/PA CMN/CMN/Exam 2022-2023 Avec Correction (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "PA CMN",
+    "element": "CMN",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/PA CMN/CMN/Exam 2023-2024 (3) (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "PA CMN",
+    "element": "CMN",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/PA CMN/CMN/Exam 2023-2024 partie rédaction correction.jpg"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "PA CMN",
+    "element": "CMN",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/PA CMN/CMN/examen cmn 24-25 version 1 mn bzaf.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "PA CMN",
+    "element": "PA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/PA CMN/PA/Examen_PA_2023-06-07 (2).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "PA CMN",
+    "element": "PA",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/PA CMN/PA/Examen_PA_2024-06-05 (2).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "PA CMN",
+    "element": "PA",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/PA CMN/PA/Ratt pa 2025.pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "SERIE",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/SERIE/Exam 2022-2023 (1) (1).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "SERIE",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/SERIE/Exam 2022-2023 avec correction (2).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "SERIE",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/SERIE/Exam 2023-2024 (4).pdf"
+  },
+  {
+    "year": "2eme",
+    "semester": "S4",
+    "module": "SERIE",
+    "element": "",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/2eme/S4/SERIE/Ratt 2022-2023.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "BUREAU",
+    "element": "",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/BUREAU/Assemblages Boulonns - BARABAS .pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "BUREAU",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/BUREAU/Examen 2025 - 2026 EADM (Sans partie des roulements).pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "BUREAU",
+    "element": "",
+    "type": "TD",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/BUREAU/TD - Assemblage Boulonn - Liaison de roue de rducteur BARABAS .pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "BUREAU",
+    "element": "",
+    "type": "TD",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/BUREAU/TD Guidage en rotation PM BARABAS (1).pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "BUREAU",
+    "element": "",
+    "type": "TD",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/BUREAU/TD Guidage en translation BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "CMN STAT",
+    "element": "CMN",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/CMN STAT/CMN/Essentiel EDP BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "CMN STAT",
+    "element": "CMN",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/CMN STAT/CMN/Examen 2025 - 2026 page 1.jpg"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "CMN STAT",
+    "element": "CMN",
+    "type": "Test",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/CMN STAT/CMN/Test 2022-2023 BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "CMN STAT",
+    "element": "STAT",
+    "type": "Rattrapage",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/CMN STAT/STAT/Rattrapage 2024-2025 BARABAS .pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "CMN STAT",
+    "element": "STAT",
+    "type": "Test",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/CMN STAT/STAT/Test 2023-2024 BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "CMN STAT",
+    "element": "STAT",
+    "type": "Test",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/CMN STAT/STAT/Test statistique 2024-2025 BARABAS .pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "EXCEL",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/EXCEL/Examen 2024 - 2025 Normal.jpeg"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "EXCEL",
+    "element": "",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/EXCEL/Examen 2025 - 2026 Normal .jpeg"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "LES LANGUES",
+    "element": "ANG",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/LES LANGUES/ANG/mnmnm.jpeg"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "LES LANGUES",
+    "element": "ANG",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/LES LANGUES/ANG/txt1.jpeg"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "LES LANGUES",
+    "element": "ANG",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/LES LANGUES/ANG/txt2.jpeg"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "LES LANGUES",
+    "element": "ANG",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/LES LANGUES/ANG/WhatsApp Image 2025-12-29 at 19.32.26.jpeg"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MDS RDM",
+    "element": "MDS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MDS RDM/MDS/EXAMEN 2011-2012 BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MDS RDM",
+    "element": "MDS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MDS RDM/MDS/Examen 2016-2017 BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MDS RDM",
+    "element": "MDS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MDS RDM/MDS/Examen 2017-2018 BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MDS RDM",
+    "element": "MDS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MDS RDM/MDS/Examen 2020-2021 BARABAS(11).pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MDS RDM",
+    "element": "MDS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MDS RDM/MDS/Examen MDS 2025 - 2026.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MDS RDM",
+    "element": "RDM",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MDS RDM/RDM/EXAMEN 2011-2012 BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MDS RDM",
+    "element": "RDM",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MDS RDM/RDM/Examen 2020-2021 BARABAS(13).pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MDS RDM",
+    "element": "RDM",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MDS RDM/RDM/Examen 2022-2023 BARABAS(11).pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MDS RDM",
+    "element": "RDM",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MDS RDM/RDM/Examen 2025-2026.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MDS RDM",
+    "element": "RDM",
+    "type": "Test",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MDS RDM/RDM/Test 2024-2025 RDM2 BARABAS .pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MECATRONIQUE",
+    "element": "ELECTRO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MECATRONIQUE/ELECTRO/Examen 2022-2023 BARABAS(9).pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MECATRONIQUE",
+    "element": "ELECTRO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MECATRONIQUE/ELECTRO/Examen 2023-2024 BARABAS (1).pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MECATRONIQUE",
+    "element": "ELECTRO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MECATRONIQUE/ELECTRO/Examen 2023-2024 BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MECATRONIQUE",
+    "element": "ELECTRO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MECATRONIQUE/ELECTRO/Examen 2025-2026 electrotechniqueelectronique de puissance .pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MECATRONIQUE",
+    "element": "TRAIT AUTO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MECATRONIQUE/TRAIT AUTO/Cours Automatique BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MECATRONIQUE",
+    "element": "TRAIT AUTO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MECATRONIQUE/TRAIT AUTO/Examen 2025 - 2026 TSAUTO (1).pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MECATRONIQUE",
+    "element": "TRAIT AUTO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MECATRONIQUE/TRAIT AUTO/Examen auto ratt 23-24 BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MECATRONIQUE",
+    "element": "TRAIT AUTO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MECATRONIQUE/TRAIT AUTO/Examen automatique PM 24-25 BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MECATRONIQUE",
+    "element": "TRAIT AUTO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MECATRONIQUE/TRAIT AUTO/Examen Traitement 23 - 24 BARABAS.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MMC FAB ADDIT",
+    "element": "MMC",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MMC FAB ADDIT/MMC/Examen 2019 - 2020 BARABAS .pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MMC FAB ADDIT",
+    "element": "MMC",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MMC FAB ADDIT/MMC/Examen 2024 - 2025 BARABAS .pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MMC FAB ADDIT",
+    "element": "MMC",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MMC FAB ADDIT/MMC/Examen MMC 2025-2026.pdf"
+  },
+  {
+    "year": "3eme",
+    "semester": "S5",
+    "module": "MMC FAB ADDIT",
+    "element": "SOUDAGE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/3eme/S5/MMC FAB ADDIT/SOUDAGE/Examen Soudage 2025 - 2026 PM.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "BASE DE DONNEES ET INFO INDUS",
+    "element": "BASE DE DONNEES",
+    "type": "TD",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/BASE DE DONNEES ET INFO INDUS/BASE DE DONNEES/Corrigé TD Fiche 1.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "BASE DE DONNEES ET INFO INDUS",
+    "element": "BASE DE DONNEES",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/BASE DE DONNEES ET INFO INDUS/BASE DE DONNEES/exam compta 21-22.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "BASE DE DONNEES ET INFO INDUS",
+    "element": "INFO INDUS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/BASE DE DONNEES ET INFO INDUS/INFO INDUS/correction -PB2-examen info indus 2021-2022.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "BASE DE DONNEES ET INFO INDUS",
+    "element": "INFO INDUS",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/BASE DE DONNEES ET INFO INDUS/INFO INDUS/correction Problème II- examen info indus 2020-2021.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "BASE DE DONNEES ET INFO INDUS",
+    "element": "INFO INDUS",
+    "type": "Rattrapage",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/BASE DE DONNEES ET INFO INDUS/INFO INDUS/correction-examen-rattrapage-info-indus-2020-2021.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "GESTION DES OP ET DE LA PROD",
+    "element": "GEST D PROD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/GESTION DES OP ET DE LA PROD/GEST D PROD/CamScanner 01-09-2023 22.47.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "GESTION DES OP ET DE LA PROD",
+    "element": "GEST D PROD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/GESTION DES OP ET DE LA PROD/GEST D PROD/CamScanner 10-28-2023 13.27 (1).pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "GESTION DES OP ET DE LA PROD",
+    "element": "GEST D PROD",
+    "type": "TD",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/GESTION DES OP ET DE LA PROD/GEST D PROD/correction de TD 2.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "GESTION DES OP ET DE LA PROD",
+    "element": "SYST D PROD",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/GESTION DES OP ET DE LA PROD/SYST D PROD/Examen-SP-21-22-Ennoncé.docx.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "GESTION DES OP ET DE LA PROD",
+    "element": "SYST D PROD",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/GESTION DES OP ET DE LA PROD/SYST D PROD/examSP-corrigé-20222023.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "LES LANGUES",
+    "element": "FR",
+    "type": "TD",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/LES LANGUES/FR/TD processus de socialisation.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "MAINTENANCE ET FIABILITE ET MECA VIB MOD MULTI PHY",
+    "element": "MAINT ET FIAB",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/MAINTENANCE ET FIABILITE ET MECA VIB MOD MULTI PHY/MAINT ET FIAB/TD1-Corrigé - v2.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "MAINTENANCE ET FIABILITE ET MECA VIB MOD MULTI PHY",
+    "element": "MAINT ET FIAB",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/MAINTENANCE ET FIABILITE ET MECA VIB MOD MULTI PHY/MAINT ET FIAB/TD2- Corrigé.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "MAINTENANCE ET FIABILITE ET MECA VIB MOD MULTI PHY",
+    "element": "MAINT ET FIAB",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/MAINTENANCE ET FIABILITE ET MECA VIB MOD MULTI PHY/MAINT ET FIAB/WhatsApp Image 2023-12-26 à 12.01.17_3010bbf2.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "MAINTENANCE ET FIABILITE ET MECA VIB MOD MULTI PHY",
+    "element": "MAINT ET FIAB",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/MAINTENANCE ET FIABILITE ET MECA VIB MOD MULTI PHY/MAINT ET FIAB/WhatsApp Image 2023-12-26 à 12.01.17_3b75e7eb.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "MAINTENANCE ET FIABILITE ET MECA VIB MOD MULTI PHY",
+    "element": "MECA VIB",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/MAINTENANCE ET FIABILITE ET MECA VIB MOD MULTI PHY/MECA VIB/Examen Mécanique vibratoire SN 2021_2022.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "PROCEDE DE FABMOCN",
+    "element": "FORGE FOND",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/PROCEDE DE FABMOCN/FORGE FOND/TD_masselottage.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "PROCEDE DE FABMOCN",
+    "element": "FORGE FOND",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/PROCEDE DE FABMOCN/FORGE FOND/TD_remplissage.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "TRANSFER THERM ET TURBO MACHINE",
+    "element": "TRANSFERT THERM",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/TRANSFER THERM ET TURBO MACHINE/TRANSFERT THERM/Examens transfert thermique avec correction.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "TRANSFER THERM ET TURBO MACHINE",
+    "element": "TURBO MACHINE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/TRANSFER THERM ET TURBO MACHINE/TURBO MACHINE/corrigé examen 2022-2023.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "TRANSFER THERM ET TURBO MACHINE",
+    "element": "TURBO MACHINE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/TRANSFER THERM ET TURBO MACHINE/TURBO MACHINE/exam turbo 21-22 avec cor.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "TRANSFER THERM ET TURBO MACHINE",
+    "element": "TURBO MACHINE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/TRANSFER THERM ET TURBO MACHINE/TURBO MACHINE/Examen 2023.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "TRANSFER THERM ET TURBO MACHINE",
+    "element": "TURBO MACHINE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/TRANSFER THERM ET TURBO MACHINE/TURBO MACHINE/Examens ( Enoncé + Rédaction ).pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S7",
+    "module": "TRANSFER THERM ET TURBO MACHINE",
+    "element": "TURBO MACHINE",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S7/TRANSFER THERM ET TURBO MACHINE/TURBO MACHINE/Examens Turbomachines.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "CONV DES ENERGIES THERMIQUES ET ELECT",
+    "element": "MACHINE ELECT",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/CONV DES ENERGIES THERMIQUES ET ELECT/MACHINE ELECT/CamScanner 06-10-2023 14.05.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "CONV DES ENERGIES THERMIQUES ET ELECT",
+    "element": "MACHINE ELECT",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/CONV DES ENERGIES THERMIQUES ET ELECT/MACHINE ELECT/CamScanner 06-10-2023 14.19.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "CONV DES ENERGIES THERMIQUES ET ELECT",
+    "element": "MACHINE ELECT",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/CONV DES ENERGIES THERMIQUES ET ELECT/MACHINE ELECT/CamScanner 06-10-2023 14.50.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "CONV DES ENERGIES THERMIQUES ET ELECT",
+    "element": "MACHINE ELECT",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/CONV DES ENERGIES THERMIQUES ET ELECT/MACHINE ELECT/CamScanner 06-10-2023 15.03.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "ECO ET MARKKET",
+    "element": "CONCEPT ECO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/ECO ET MARKKET/CONCEPT ECO/exam eco 21-22 corr.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "ECO ET MARKKET",
+    "element": "CONCEPT ECO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/ECO ET MARKKET/CONCEPT ECO/exam eco 21-22.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "ECO ET MARKKET",
+    "element": "CONCEPT ECO",
+    "type": "Final",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/ECO ET MARKKET/CONCEPT ECO/Exam_Eco_Concp_21_22.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "ECO ET MARKKET",
+    "element": "CONCEPT ECO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/ECO ET MARKKET/CONCEPT ECO/QCM ECO Enoncé.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "ECO ET MARKKET",
+    "element": "CONCEPT ECO",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/ECO ET MARKKET/CONCEPT ECO/QCMMMM.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "QUALITE",
+    "element": "DEMARCHE QUALITE",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/QUALITE/DEMARCHE QUALITE/CamScanner 04-13-2022 12.26.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "QUALITE",
+    "element": "DEMARCHE QUALITE",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/QUALITE/DEMARCHE QUALITE/Documents scannés (1).pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "QUALITE",
+    "element": "MSP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/QUALITE/MSP/serie1.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "QUALITE",
+    "element": "MSP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/QUALITE/MSP/serie2.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "QUALITE",
+    "element": "MSP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/QUALITE/MSP/serie3.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "QUALITE",
+    "element": "MSP",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/QUALITE/MSP/zine - management de qualité.pdf"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090819_947.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090839_539.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090847_140.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090858_028.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090903_889.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090916_184.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090923_042.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090937_389.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090942_890.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090952_942.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_090958_930.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_091011_194.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_091017_959.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_091032_305.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_091038_221.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_091050_171.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_091055_217.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_091252_893.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_091314_270.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_091334_927.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "CFD",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/CFD/cfao exs-20260221T115522Z-1-001/cfao exs/IMG_20230326_091344_463.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "SYS ENERGETIQUE",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/SYS ENERGETIQUE/photo_2023-05-30_11-56-47.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "SYS ENERGETIQUE",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/SYS ENERGETIQUE/photo_2023-05-30_11-56-50.jpg"
+  },
+  {
+    "year": "4eme",
+    "semester": "S8",
+    "module": "SYS ENERGETIQUES ET MODELISATION",
+    "element": "SYS ENERGETIQUE",
+    "type": "File",
+    "file": "ASSETS/EXAMS/ENSAM/4eme/S8/SYS ENERGETIQUES ET MODELISATION/SYS ENERGETIQUE/vol_finis_sderradji_1.pdf"
+  }
+]
