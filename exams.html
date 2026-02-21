@@ -1,0 +1,250 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Old Exams • ENSAM Student Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="nav-left">
+        <div class="brand">
+          <img class="brand-logo" src="ASSETS/logo.png" alt="ENSAM Logo">
+          <div class="brand-title">
+            <div class="top">ENSAM Student Hub</div>
+            <div class="sub">Meknès • Map • Exams • Guide</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="map.html">Map</a>
+        <a href="exams.html" class="active">Old Exams</a>
+        <a href="system.html">School System</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="card">
+    <h1>Old Exams Library</h1>
+    <p>Grouped by year. PDF + Images. Smooth filters + colorful semester badges.</p>
+
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+      <input id="q" placeholder="Search (module, element, type)..." style="min-width:240px">
+      <select id="year"><option value="all">All years</option></select>
+      <select id="sem"><option value="all">All semesters</option></select>
+      <select id="type"><option value="all">All types</option></select>
+      <select id="format"><option value="all">All formats</option></select>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Results</h2>
+    <div id="list"></div>
+  </div>
+</main>
+
+<script>
+async function loadJSON(path){
+  const res = await fetch(path);
+  if(!res.ok) throw new Error("Cannot load " + path);
+  return await res.json();
+}
+const norm = s => (s||"").toLowerCase().trim();
+
+function getFormatFromFile(file){
+  const f = (file||"").toLowerCase();
+  if (f.endsWith(".pdf")) return "PDF";
+  if (f.endsWith(".png") || f.endsWith(".jpg") || f.endsWith(".jpeg") || f.endsWith(".webp")) return "Image";
+  return "Other";
+}
+
+function semClass(semester){
+  const s = norm(semester).replace(/\s+/g,"");
+  // handles "S1" or "s1" etc
+  const m = s.match(/^s(\d+)$/);
+  if(!m) return "";
+  return "s" + m[1];
+}
+
+function moduleIcon(moduleName){
+  const m = norm(moduleName);
+  if(!m) return "📄";
+  if(m.includes("math") || m.includes("alg") || m.includes("analyse")) return "📐";
+  if(m.includes("phys") || m.includes("meca") || m.includes("méc")) return "⚙️";
+  if(m.includes("elec") || m.includes("élec") || m.includes("electron") ) return "⚡";
+  if(m.includes("info") || m.includes("prog") || m.includes("informat")) return "💻";
+  if(m.includes("thermo") || m.includes("transfert") || m.includes("heat")) return "🔥";
+  if(m.includes("chim") || m.includes("chem")) return "🧪";
+  if(m.includes("mat") || m.includes("mater") || m.includes("matér")) return "🧱";
+  if(m.includes("stat") || m.includes("proba")) return "📊";
+  if(m.includes("anglais") || m.includes("english") || m.includes("français") || m.includes("french")) return "🗣️";
+  if(m.includes("gestion") || m.includes("eco") || m.includes("éco")) return "📈";
+  return "📄";
+}
+
+function fillSelect(id, values){
+  const sel = document.getElementById(id);
+  values.forEach(v=>{
+    const opt = document.createElement("option");
+    opt.value = v;
+    opt.textContent = v;
+    sel.appendChild(opt);
+  });
+}
+
+let exams = [];
+
+function groupByYear(items){
+  const map = new Map();
+  items.forEach(e=>{
+    const y = e.year || "Unknown";
+    if(!map.has(y)) map.set(y, []);
+    map.get(y).push(e);
+  });
+  // sort years with a nice order: 1err,2eme,3eme,4eme then others
+  const order = ["1err","2eme","3eme","4eme","1er","2e","3e","4e"];
+  const years = Array.from(map.keys()).sort((a,b)=>{
+    const ia = order.indexOf(a), ib = order.indexOf(b);
+    if(ia !== -1 || ib !== -1){
+      return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+    }
+    return a.localeCompare(b);
+  });
+
+  return years.map(y=>{
+    const arr = map.get(y);
+    // sort inside year by semester then module
+    arr.sort((a,b)=>{
+      const sa = norm(a.semester), sb = norm(b.semester);
+      if(sa !== sb) return sa.localeCompare(sb);
+      return norm(a.module).localeCompare(norm(b.module));
+    });
+    return { year: y, items: arr };
+  });
+}
+
+function render(items){
+  const list = document.getElementById("list");
+  list.innerHTML = "";
+
+  if(!items.length){
+    list.innerHTML = `<p class="small">No results.</p>`;
+    return;
+  }
+
+  const groups = groupByYear(items);
+
+  groups.forEach((g, idx)=>{
+    const wrap = document.createElement("details");
+    wrap.className = "year-group";
+    // open first group by default (feel free to change)
+    if(idx === 0) wrap.open = true;
+
+    const summary = document.createElement("summary");
+    summary.className = "year-summary";
+    summary.innerHTML = `
+      <div class="year-title">📚 ${g.year}</div>
+      <div style="display:flex;gap:10px;align-items:center">
+        <div class="year-count">${g.items.length} files</div>
+        <div class="chev">▾</div>
+      </div>
+    `;
+    wrap.appendChild(summary);
+
+    const grid = document.createElement("div");
+    grid.className = "exam-grid";
+
+    g.items.forEach(e=>{
+      const fmt = e.format || getFormatFromFile(e.file);
+      const sClass = semClass(e.semester);
+      const icon = moduleIcon(e.module);
+
+      const card = document.createElement("div");
+      card.className = "card exam-card";
+      card.innerHTML = `
+        <div class="exam-row">
+          <div class="exam-left">
+            <div class="mod-icon">${icon}</div>
+            <div>
+              <h2 style="margin:0 0 6px">${e.module || "Untitled"}</h2>
+              <div class="badges">
+                <span class="badge ${sClass}">${e.semester || ""}</span>
+                <span class="badge">${e.type || "Exam"}</span>
+                <span class="badge">${fmt}</span>
+                ${e.element ? `<span class="badge"> ${e.element} </span>` : ``}
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:flex-end">
+            <a class="btn primary" href="${e.file}" target="_blank" rel="noreferrer">Open</a>
+            <a class="btn" href="${e.file}" download>Download</a>
+          </div>
+        </div>
+
+        <div class="small" style="margin-top:10px; opacity:.85">${e.file}</div>
+      `;
+      grid.appendChild(card);
+    });
+
+    wrap.appendChild(grid);
+    list.appendChild(wrap);
+  });
+}
+
+function apply(){
+  const q = norm(document.getElementById("q").value);
+  const year = document.getElementById("year").value;
+  const sem = document.getElementById("sem").value;
+  const type = document.getElementById("type").value;
+  const format = document.getElementById("format").value;
+
+  const filtered = exams.filter(e=>{
+    const fmt = e.format || getFormatFromFile(e.file);
+    const blob = norm([e.year,e.semester,e.module,e.element,e.type,fmt].join(" "));
+
+    const okQ = !q || blob.includes(q);
+    const okY = (year==="all") || (e.year===year);
+    const okS = (sem==="all") || (e.semester===sem);
+    const okT = (type==="all") || (e.type===type);
+    const okF = (format==="all") || (fmt===format);
+
+    return okQ && okY && okS && okT && okF;
+  });
+
+  render(filtered);
+}
+
+(async function init(){
+  exams = await loadJSON("DATA/exams.json");
+  exams = exams.map(e => ({...e, format: e.format || getFormatFromFile(e.file)}));
+
+  const years = [...new Set(exams.map(e=>e.year).filter(Boolean))].sort();
+  const sems  = [...new Set(exams.map(e=>e.semester).filter(Boolean))].sort();
+  const types = [...new Set(exams.map(e=>e.type).filter(Boolean))].sort();
+  const fmts  = [...new Set(exams.map(e=>e.format).filter(Boolean))].sort();
+
+  fillSelect("year", years);
+  fillSelect("sem", sems);
+  fillSelect("type", types);
+  fillSelect("format", fmts);
+
+  render(exams);
+
+  ["q","year","sem","type","format"].forEach(id=>{
+    document.getElementById(id).addEventListener("input", apply);
+    document.getElementById(id).addEventListener("change", apply);
+  });
+})();
+</script>
+
+</body>
+</html>

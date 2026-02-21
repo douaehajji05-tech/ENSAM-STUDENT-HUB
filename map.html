@@ -1,0 +1,131 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Map • ENSAM Student Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <style>
+    #map{height:70vh;border-radius:18px;border:1px solid #e7e7ef;overflow:hidden}
+    .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    input,select{padding:10px 12px;border-radius:12px;border:1px solid #e7e7ef;background:#fff}
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <div class="nav-left">
+        <div class="brand">
+          <img class="brand-logo" src="ASSETS/logo.png" alt="ENSAM Logo">
+          <div class="brand-title">
+            <div class="top">ENSAM Student Hub</div>
+            <div class="sub">Meknès • Map • Exams • Guide</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="map.html" class="active">Map</a>
+        <a href="exams.html">Old Exams</a>
+        <a href="system.html">School System</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="card">
+    <h1>Map Around ENSAM</h1>
+    <p>Search places and filter by category.</p>
+
+    <div class="row">
+      <input id="q" placeholder="Search (name, category)..." />
+      <select id="cat">
+        <option value="all">All categories</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="card">
+    <div id="map"></div>
+  </div>
+</main>
+
+<script>
+async function loadJSON(path){
+  const res = await fetch(path);
+  return await res.json();
+}
+function normalize(s){ return (s||"").toLowerCase().trim(); }
+
+let map, layer, places = [];
+
+function fillCategories(){
+  const sel = document.getElementById("cat");
+  const cats = [...new Set(places.map(p=>p.category))].sort();
+  cats.forEach(c=>{
+    const opt = document.createElement("option");
+    opt.value = c;
+    opt.textContent = c;
+    sel.appendChild(opt);
+  });
+}
+
+function renderMarkers(list){
+  layer.clearLayers();
+  list.forEach(p=>{
+    const cls =
+  (p.category || "").toLowerCase().includes("hospital") ? "hospital" :
+  (p.category || "").toLowerCase().includes("pharmacy") ? "pharmacy" :
+  (p.category || "").toLowerCase().includes("gym") ? "gym" :
+  (p.category || "").toLowerCase().includes("supermarket") ? "supermarket" :
+  (p.category || "").toLowerCase().includes("school") ? "school" : "other";
+
+const popup = `
+  <b>${p.name}</b><br>
+  <span class="tag ${cls}">${p.category}</span><br><br>
+  ${p.note ? p.note + "<br>" : ""}
+`;
+    L.marker([p.lat, p.lng]).addTo(layer).bindPopup(popup);
+  });
+}
+
+function apply(){
+  const q = normalize(document.getElementById("q").value);
+  const cat = document.getElementById("cat").value;
+
+  const filtered = places.filter(p=>{
+    const okQ = !q || normalize(p.name).includes(q) || normalize(p.category).includes(q);
+    const okC = (cat === "all") || p.category === cat;
+    return okQ && okC;
+  });
+
+  renderMarkers(filtered);
+}
+
+(async function init(){
+  places = await loadJSON("DATA/places.json");
+
+  map = L.map("map").setView([33.8583703, -5.5716649], 15);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(map);
+
+  layer = L.layerGroup().addTo(map);
+
+  fillCategories();
+  renderMarkers(places);
+
+  document.getElementById("q").addEventListener("input", apply);
+  document.getElementById("cat").addEventListener("change", apply);
+})();
+</script>
+
+</body>
+</html>

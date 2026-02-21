@@ -1,0 +1,318 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>School System • ENSAM Student Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="nav-left">
+        <div class="brand">
+          <img class="brand-logo" src="ASSETS/logo.png" alt="ENSAM Logo">
+          <div class="brand-title">
+            <div class="top">ENSAM Student Hub</div>
+            <div class="sub">Meknès • Map • Exams • Guide</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="links">
+        <a href="index.html">Home</a>
+        <a href="map.html">Map</a>
+        <a href="exams.html">Old Exams</a>
+        <a href="system.html" class="active">School System</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero guide-hero">
+    <div class="guide-hero-top">
+      <div>
+        <h1>ENSAM Meknès – Academic System Guide</h1>
+        <p>
+          A clear, student-friendly overview of how semesters, validation, retakes, attendance rules,
+          internships, and specializations work at ENSAM.
+        </p>
+        <div class="kpi">
+          <span class="pill">🎓 5-year program</span>
+          <span class="pill">📚 Modules & elements</span>
+          <span class="pill">🧾 CC + Exam + Retake</span>
+          <span class="pill">🧭 Tracks & specializations</span>
+        </div>
+      </div>
+
+      <div class="guide-actions">
+        <a class="btn primary" href="ASSETS/ENSAM_Academic_System_Full_Guide.pdf" target="_blank" rel="noreferrer">
+          📄 Download PDF
+        </a>
+        <a class="btn" href="#toc">📌 Jump to sections</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="card toc" id="toc">
+    <h2>Table of Contents</h2>
+    <div class="toc-grid">
+      <a class="toc-item" href="#overview">1. General Overview</a>
+      <a class="toc-item" href="#evaluation">2. Evaluation System</a>
+      <a class="toc-item" href="#retake">2.1 Retake (Rattrapage)</a>
+      <a class="toc-item" href="#rachetages">3. Rachetages</a>
+      <a class="toc-item" href="#validation">4. Validation Rules</a>
+      <a class="toc-item" href="#reserve">5. Reserve Policy</a>
+      <a class="toc-item" href="#attendance">6. Attendance Policy</a>
+      <a class="toc-item" href="#internships">7. Internships</a>
+      <a class="toc-item" href="#tracks">8. Tracks & Specialization</a>
+    </div>
+  </section>
+
+  <section class="guide">
+
+    <article class="card guide-section" id="overview">
+      <div class="guide-head">
+        <h2>1. General Overview</h2>
+        <span class="taggy">Basics</span>
+      </div>
+      <p>
+        ENSAM Meknès is a five-year engineering school awarding the <b>Engineering Degree</b>.
+        The program is structured into a <b>Preparatory Cycle</b> and an <b>Engineering Cycle</b>.
+      </p>
+
+      <div class="callout">
+        <b>Total: 10 semesters</b>
+        <ul>
+          <li><b>Preparatory Cycle:</b> 2 years = 4 semesters</li>
+          <li><b>Engineering Cycle:</b> 3 years = 5 academic semesters + <b>S10</b> internship (PFE)</li>
+        </ul>
+      </div>
+
+      <p>
+        Each semester lasts about <b>14 weeks</b> and contains approximately <b>7 modules</b>.
+        Each module is composed of multiple <b>elements</b>. There is <b>no credit-based system</b>.
+      </p>
+    </article>
+
+    <article class="card guide-section" id="evaluation">
+      <div class="guide-head">
+        <h2>2. Evaluation System</h2>
+        <span class="taggy">Grades</span>
+      </div>
+
+      <div class="two-col">
+        <div class="mini">
+          <h3>Semester timeline</h3>
+          <ul>
+            <li><b>Week 7:</b> Continuous Assessment (CC week)</li>
+            <li><b>Week 14:</b> Final Exam week</li>
+          </ul>
+        </div>
+        <div class="mini">
+          <h3>General breakdown</h3>
+          <ul>
+            <li><b>CC:</b> 30%</li>
+            <li><b>Final Exam:</b> 70%</li>
+            <li>Some modules include <b>TP</b> and/or tests</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="note">
+        Coefficients and details are available on <b>School App</b>.
+      </p>
+    </article>
+
+    <article class="card guide-section" id="retake">
+      <div class="guide-head">
+        <h2>2.1 Retake System (Rattrapage)</h2>
+        <span class="taggy">Retake</span>
+      </div>
+
+      <div class="callout">
+        <b>Maximum grade after retake</b>
+        <ul>
+          <li><b>Preparatory Cycle:</b> 11/20</li>
+          <li><b>Engineering Cycle:</b> 12/20</li>
+        </ul>
+      </div>
+
+      <p>
+        Retake does not always cancel continuous assessment. In practice, if keeping a test/CC grade would prevent
+        validation, its coefficient may be considered zero so that the retake exam can weigh more (up to 100%).
+      </p>
+
+      <p>
+        If the element contains a <b>TP</b>, the TP grade is always counted, even during retake.
+      </p>
+    </article>
+
+    <article class="card guide-section" id="rachetages">
+      <div class="guide-head">
+        <h2>3. Rachetages System</h2>
+        <span class="taggy">Council</span>
+      </div>
+
+      <p>
+        <b>Rachetages</b> is an academic adjustment decided during the class council. If a student is very close to
+        validation, professors may add missing points to validate the element. Each module may define its own internal
+        threshold.
+      </p>
+
+      <div class="two-col">
+        <div class="mini">
+          <h3>Restrictions</h3>
+          <ul>
+            <li><b>2 absences</b> → lose Rachetages eligibility</li>
+            <li><b>12 absences</b> → lose the first retake (most missed element)</li>
+            <li><b>15 absences</b> → lose three retake rights</li>
+            <li><b>~37 absences</b> → disciplinary council</li>
+          </ul>
+        </div>
+        <div class="mini">
+          <h3>Justifications</h3>
+          <ul>
+            <li>Submit within <b>48 hours</b></li>
+            <li>Late justifications are not accepted</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="card guide-section" id="validation">
+      <div class="guide-head">
+        <h2>4. Validation Rules</h2>
+        <span class="taggy">Pass / Fail</span>
+      </div>
+
+      <div class="two-col">
+        <div class="mini">
+          <h3>Element validation minimum</h3>
+          <ul>
+            <li><b>Preparatory:</b> 11/20</li>
+            <li><b>Engineering:</b> 12/20</li>
+          </ul>
+        </div>
+        <div class="mini">
+          <h3>Automatic repetition thresholds</h3>
+          <ul>
+            <li><b>&lt; 7/20</b> (Preparatory)</li>
+            <li><b>&lt; 8/20</b> (Engineering)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <b>Compensation</b>
+        <ul>
+          <li>Allowed only <b>within the same module</b></li>
+          <li>If module average <b>≥ 7</b> → compensation possible</li>
+          <li>If module average <b>&lt; 7</b> → element is automatically NV</li>
+        </ul>
+      </div>
+
+      <p class="note">
+        Semester validation: <b>≥ 11</b> (Preparatory) and <b>≥ 12</b> (Engineering).
+      </p>
+    </article>
+
+    <article class="card guide-section" id="reserve">
+      <div class="guide-head">
+        <h2>5. Academic Reserve Policy</h2>
+        <span class="taggy">Rules</span>
+      </div>
+      <ul>
+        <li>One reserve year allowed in the <b>Preparatory Cycle</b></li>
+        <li>One reserve year allowed in the <b>Engineering Cycle</b></li>
+        <li>Maximum total: <b>2 reserve years</b> (risk of exclusion beyond this)</li>
+      </ul>
+    </article>
+
+    <article class="card guide-section" id="attendance">
+      <div class="guide-head">
+        <h2>6. Attendance Policy</h2>
+        <span class="taggy">Absences</span>
+      </div>
+      <p>
+        Attendance is strictly monitored. Sanctions increase with the number of absences.
+      </p>
+
+      <div class="callout">
+        <b>Sanctions progression</b>
+        <ul>
+          <li><b>2 absences</b> → loss of Rachetages</li>
+          <li><b>12 absences</b> → loss of first retake right</li>
+          <li><b>15 absences</b> → loss of three retake rights</li>
+          <li><b>~37 absences</b> → disciplinary council</li>
+        </ul>
+      </div>
+
+      <p class="note">
+        If you miss an exam with a valid justification, the retake replaces the normal exam
+        and no additional retake opportunity is granted.
+      </p>
+    </article>
+
+    <article class="card guide-section" id="internships">
+      <div class="guide-head">
+        <h2>7. Internships</h2>
+        <span class="taggy">Stages</span>
+      </div>
+      <ul>
+        <li><b>3rd year:</b> Initiation Internship</li>
+        <li><b>4th year:</b> PFA Internship</li>
+        <li><b>5th year:</b> PFE Internship (entire <b>S10</b>)</li>
+      </ul>
+    </article>
+
+    <article class="card guide-section" id="tracks">
+      <div class="guide-head">
+        <h2>8. Tracks & Specialization</h2>
+        <span class="taggy">Tracks</span>
+      </div>
+
+      <div class="callout">
+        <b>How specialization is chosen</b>
+        <ul>
+          <li>Choice happens in <b>3rd year</b>, based on ranking</li>
+          <li>Ranking = <b>50%</b> 1st-year ranking + <b>50%</b> 2nd-year ranking</li>
+        </ul>
+      </div>
+
+      <div class="two-col">
+        <div class="mini">
+          <h3>Main tracks</h3>
+          <ul>
+            <li>Mechanical</li>
+            <li>Industrial</li>
+            <li>Electromechanical</li>
+            <li>Civil Engineering</li>
+          </ul>
+        </div>
+        <div class="mini">
+          <h3>When specialization starts</h3>
+          <ul>
+            <li>3rd year → common core</li>
+            <li>4th year S1 → still common</li>
+            <li>4th year S2 (S8) → specialization begins</li>
+            <li>5th year → full specialization + PFE</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <footer>
+    Built for ENSAM students • Update anytime as rules evolve
+  </footer>
+
+</main>
+
+</body>
+</html>
